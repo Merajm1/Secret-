@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>For Mihika 💕 | Valentine's Day</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Reset for mobile */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Safe area for iPhone X and newer */
+        :root {
+            --safe-area-top: env(safe-area-inset-top, 0px);
+            --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+            --safe-area-left: env(safe-area-inset-left, 0px);
+            --safe-area-right: env(safe-area-inset-right, 0px);
+        }
+        
+        html, body {
+            height: 100%;
+            width: 100%;
+            overflow-x: hidden;
+            touch-action: manipulation;
+            background: #ffeff6;
+        }
+        
+        body {
+            font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            padding-top: calc(20px + var(--safe-area-top));
+            padding-bottom: calc(20px + var(--safe-area-bottom));
+            color: #8a0033;
+            background: linear-gradient(135deg, #ffd6e7 0%, #ffc2da 100%);
+        }
+        
+        /* Main container optimized for iPhone & tablets */
+        .valentine-container {
+            width: 100%;
+            max-width: 500px;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 
+                0 20px 40px rgba(255, 0, 102, 0.15),
+                0 10px 20px rgba(255, 0, 102, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            overflow: hidden;
+            position: relative;
+            border: 8px solid #ff4d94;
+            padding-bottom: 30px;
+            min-height: 85vh;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Cute header with special message */
+        .cute-header {
+            background: linear-gradient(135deg, #ff4d94 0%, #ff0066 100%);
+            padding: 30px 25px 25px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(255, 0, 102, 0.2);
+        }
+        
+        .cute-header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 12px;
+            background: linear-gradient(90deg, #ffcc00, #ff9900, #ffcc00);
+            z-index: 2;
+        }
+        
+        .cute-header::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+        
+        .pretty-girl-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            color: #fffacd;
+            text-shadow: 
+                3px 3px 0 #ff3385,
+                6px 6px 0 rgba(0, 0, 0, 0.1);
+            margin-bottom: 10px;
+            line-height: 1.2;
+            position: relative;
+            z-index: 1;
+            animation: textGlow 2s infinite alternate;
+        }
+        
+        @keyframes textGlow {
+            0% { text-shadow: 3px 3px 0 #ff3385, 6px 6px 0 rgba(0, 0, 0, 0.1); }
+            100% { text-shadow: 3px 3px 0 #ff3385, 6px 6px 0 rgba(0, 0, 0, 0.1), 0 0 15px #ffcc00; }
+        }
+        
+        .mihika-name {
+            font-size: 3.5rem;
+            display: block;
+            color: white;
+            text-shadow: 
+                4px 4px 0 #ff3385,
+                8px 8px 0 rgba(0, 0, 0, 0.15);
+            margin-top: 5px;
+            line-height: 1.1;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            animation: namePulse 1.5s infinite alternate;
+            background: linear-gradient(to right, #fffacd, #ffcc00);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        @keyframes namePulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+        
+        .valentine-question {
+            font-size: 1.5rem;
+            color: #fff0f5;
+            margin-top: 15px;
+            font-weight: 700;
+            background: rgba(255, 204, 0, 0.2);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 30px;
+            border: 2px dashed #ffcc00;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Cute message box */
+        .message-container {
+            flex: 1;
+            padding: 30px 25px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        
+        .special-message {
+            background: #fff9fc;
+            border-radius: 25px;
+            padding: 25px;
+            width: 100%;
+            text-align: center;
+            border: 4px solid #ffccdd;
+            box-shadow: 0 10px 20px rgba(255, 102, 178, 0.15);
+            position: relative;
+            margin-bottom: 25px;
+        }
+        
+        .special-message::before {
+            content: "";
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 20px;
+            background: #ffccdd;
+            border-radius: 10px;
+        }
+        
+        .message-text {
+            font-size: 1.4rem;
+            line-height: 1.7;
+            color: #660029;
+            margin-bottom: 15px;
+        }
+        
+        .highlight {
+            color: #ff0066;
+            font-weight: 900;
+            font-size: 1.6rem;
+        }
+        
+        /* Interactive buttons section */
+        .buttons-container {
+            width: 100%;
+            padding: 20px 25px 10px;
+            position: relative;
+            min-height: 180px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .buttons-wrapper {
+            position: relative;
+            width: 100%;
+            height: 160px;
+            background: #ffe6f2;
+            border-radius: 25px;
+            padding: 20px;
+            box-shadow: 
+                inset 0 0 20px rgba(255, 0, 102, 0.1),
+                0 5px 15px rgba(255, 0, 102, 0.1);
+            border: 3px dashed #ff99cc;
+        }
+        
+        .valentine-button {
+            display: block;
+            width: 90%;
+            margin: 0 auto;
+            padding: 22px 30px;
+            font-size: 1.8rem;
+            font-weight: 900;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 
+                0 10px 20px rgba(0, 0, 0, 0.15),
+                0 6px 6px rgba(0, 0, 0, 0.1);
+            touch-action: manipulation;
+            -webkit-touch-callout: none;
+            position: relative;
+            overflow: hidden;
+            z-index: 10;
+        }
+        
+        .valentine-button:active {
+            transform: translateY(6px) scale(0.98);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .yes-button {
+            background: linear-gradient(145deg, #ff3385, #ff0066);
+            color: white;
+            border: 5px solid #ff66b2;
+            z-index: 20;
+            position: relative;
+        }
+        
+        .yes-button::before {
+            content: "";
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            background: linear-gradient(145deg, #ff66b2, #ff3385);
+            border-radius: 70px;
+            z-index: -1;
+            opacity: 0.5;
+            filter: blur(10px);
+        }
+        
+        .no-button {
+            background: linear-gradient(145deg, #ffcc00, #ff9900);
+            color: #660029;
+            border: 5px solid #ffcc66;
+            position: absolute;
+            top: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            z-index: 5;
+        }
+        
+        .no-button::after {
+            content: "💨";
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            opacity: 0.8;
+        }
+        
+        /* Cute elements */
+        .cute-elements {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 20px 25px 10px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .cat-element {
+            font-size: 4rem;
+            margin: 0 10px;
+            filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.1));
+            animation: catFloat 3s infinite ease-in-out;
+        }
+        
+        .cat-element:nth-child(1) { animation-delay: 0s; }
+        .cat-element:nth-child(2) { animation-delay: 0.5s; }
+        .cat-element:nth-child(3) { animation-delay: 1s; }
+        .cat-element:nth-child(4) { animation-delay: 1.5s; }
+        
+        @keyframes catFloat {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+        
+        .balloon-element {
+            width: 50px;
+            height: 65px;
+            border-radius: 50%;
+            margin: 5px 15px;
+            position: relative;
+            animation: balloonBob 4s infinite ease-in-out;
+            box-shadow: 
+                inset -8px -8px 0 rgba(0, 0, 0, 0.1),
+                0 5px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .balloon-element:before {
+            content: "";
+            position: absolute;
+            width: 3px;
+            height: 50px;
+            background: rgba(0, 0, 0, 0.15);
+            bottom: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .balloon-element:nth-child(1) {
+            background: radial-gradient(circle at 30% 30%, #ff3385, #cc0066);
+            animation-delay: 0s;
+        }
+        
+        .balloon-element:nth-child(2) {
+            background: radial-gradient(circle at 30% 30%, #ff66b2, #ff0066);
+            animation-delay: 0.3s;
+        }
+        
+        .balloon-element:nth-child(3) {
+            background: radial-gradient(circle at 30% 30%, #ffcc00, #ff9900);
+            animation-delay: 0.6s;
+        }
+        
+        @keyframes balloonBob {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-25px) rotate(3deg); }
+        }
+        
+        /* Response display */
+        .response-container {
+            min-height: 80px;
+            margin: 15px 25px 25px;
+            padding: 20px;
+            background: #fff0f5;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 3px solid #ff99cc;
+            box-shadow: 0 5px 15px rgba(255, 102, 178, 0.2);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: center;
+        }
+        
+        .response-text {
+            font-size: 1.7rem;
+            font-weight: 900;
+            color: #ff0066;
+            transition: all 0.3s;
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        /* Floating hearts background */
+        .floating-hearts {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .floating-heart {
+            position: absolute;
+            font-size: 1.5rem;
+            color: #ff3385;
+            opacity: 0;
+            z-index: -1;
+        }
+        
+        /* Footer */
+        .footer-note {
+            text-align: center;
+            padding: 15px 25px 5px;
+            color: #99004d;
+            font-size: 1rem;
+            font-style: italic;
+            border-top: 2px dashed #ff99cc;
+            margin: 0 25px;
+        }
+        
+        /* iPad/Tablet Optimizations */
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .valentine-container {
+                max-width: 600px;
+                max-height: 85vh;
+            }
+            
+            .pretty-girl-text {
+                font-size: 3.5rem;
+            }
+            
+            .mihika-name {
+                font-size: 4.5rem;
+            }
+            
+            .valentine-button {
+                padding: 25px 35px;
+                font-size: 2.2rem;
+            }
+            
+            .no-button {
+                top: 90px;
+            }
+            
+            .cat-element {
+                font-size: 5rem;
+            }
+            
+            .balloon-element {
+                width: 70px;
+                height: 85px;
+            }
+        }
+        
+        /* iPhone X/XS/11 Pro/12/13 - Tall screens */
+        @media (max-height: 850px) and (max-width: 430px) {
+            .valentine-container {
+                min-height: 82vh;
+                max-height: 88vh;
+            }
+            
+            .cute-header {
+                padding: 25px 20px 20px;
+            }
+            
+            .pretty-girl-text {
+                font-size: 2.3rem;
+            }
+            
+            .mihika-name {
+                font-size: 2.8rem;
+            }
+            
+            .message-container {
+                padding: 20px 20px 15px;
+            }
+            
+            .buttons-container {
+                min-height: 160px;
+                padding: 15px 20px 10px;
+            }
+            
+            .valentine-button {
+                padding: 18px 25px;
+                font-size: 1.6rem;
+            }
+        }
+        
+        /* Small phones */
+        @media (max-width: 370px) {
+            .pretty-girl-text {
+                font-size: 2rem;
+            }
+            
+            .mihika-name {
+                font-size: 2.4rem;
+            }
+            
+            .valentine-button {
+                font-size: 1.5rem;
+                padding: 16px 22px;
+            }
+            
+            .message-text {
+                font-size: 1.2rem;
+            }
+        }
+        
+        /* Landscape orientation */
+        @media (max-height: 600px) and (orientation: landscape) {
+            .valentine-container {
+                max-height: 95vh;
+                min-height: 90vh;
+                flex-direction: row;
+                flex-wrap: wrap;
+                max-width: 90%;
+            }
+            
+            .cute-header {
+                width: 100%;
+                border-bottom-left-radius: 40px;
+                border-bottom-right-radius: 40px;
+                padding: 20px 25px 15px;
+            }
+            
+            .pretty-girl-text {
+                font-size: 2rem;
+            }
+            
+            .mihika-name {
+                font-size: 2.5rem;
+            }
+            
+            .message-container {
+                width: 50%;
+                padding: 20px;
+            }
+            
+            .buttons-container {
+                width: 50%;
+                min-height: 250px;
+                padding: 20px;
+            }
+            
+            .cute-elements, .response-container, .footer-note {
+                width: 100%;
+            }
+        }
+        
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #330014;
+            }
+            
+            .valentine-container {
+                background: #1a000a;
+                border-color: #ff3385;
+            }
+            
+            .special-message {
+                background: #260011;
+                border-color: #660029;
+            }
+            
+            .message-text {
+                color: #ffccdd;
+            }
+            
+            .buttons-wrapper {
+                background: #33001a;
+                border-color: #660029;
+            }
+            
+            .response-container {
+                background: #260011;
+                border-color: #660029;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="valentine-container">
+        <div class="cute-header">
+            <div class="pretty-girl-text">Hey Pretty Girl 💖</div>
+            <div class="mihika-name">Mihika</div>
+            <div class="valentine-question">Will you be my Valentine?</div>
+        </div>
+        
+        <div class="floating-hearts" id="floatingHearts"></div>
+        
+        <div class="message-container">
+            <div class="special-message">
+                <p class="message-text">My dearest <span class="highlight">Mihika</span>, from the moment I met you, my world has been filled with colors I never knew existed. Your smile is my favorite sight, and your laughter is my favorite sound.</p>
+                <p class="message-text">You're the most amazing person I know - kind, beautiful, and simply wonderful in every way. Today and every day, I feel so lucky to have you in my life.</p>
+            </div>
+            
+            <div class="buttons-container">
+                <div class="buttons-wrapper">
+                    <button class="valentine-button yes-button" id="yesBtn">YES! 💝</button>
+                    <button class="valentine-button no-button" id="noBtn">No 😢</button>
+                </div>
+            </div>
+            
+            <div class="cute-elements">
+                <div class="cat-element">😻</div>
+                <div class="balloon-element"></div>
+                <div class="cat-element">🐈‍⬛</div>
+                <div class="balloon-element"></div>
+                <div class="cat-element">🐾</div>
+                <div class="balloon-element"></div>
+            </div>
+            
+            <div class="response-container">
+                <div class="response-text" id="responseText">Tap your answer above, beautiful! 💕</div>
+            </div>
+        </div>
+        
+        <div class="footer-note">
+            <p>Made with infinite love for the most special person 💖</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // DOM Elements
+            const yesBtn = document.getElementById('yesBtn');
+            const noBtn = document.getElementById('noBtn');
+            const responseText = document.getElementById('responseText');
+            const floatingHearts = document.getElementById('floatingHearts');
+            const buttonsWrapper = document.querySelector('.buttons-wrapper');
+            
+            // Create initial floating hearts
+            createFloatingHearts(15);
+            
+            // No button movement logic
+            const moveNoButton = () => {
+                const wrapperRect = buttonsWrapper.getBoundingClientRect();
+                const noBtnRect = noBtn.getBoundingClientRect();
+                
+                // Calculate max positions within wrapper
+                const maxX = wrapperRect.width - noBtnRect.width;
+                const maxY = wrapperRect.height - noBtnRect.height;
+                
+                // Generate random position
+                const randomX = Math.max(0, Math.floor(Math.random() * maxX));
+                const randomY = Math.max(0, Math.floor(Math.random() * maxY));
+                
+                // Apply new position with smooth animation
+                noBtn.style.transition = 'all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                noBtn.style.left = randomX + 'px';
+                noBtn.style.top = randomY + 'px';
+                
+                // Change button text to cute alternatives
+                const noTexts = [
+                    'No 😢', 'Are you sure?', 
+                    'Really? 🥺', 'Think again! 💭', 
+                    'Try again! 👆', 'Not today! 😅', 
+                    'Oops! Missed! 🙈', 'Too slow! 🐢',
+                    'Nope! 😝', 'Maybe later? 🤔',
+                    'Haha try again! 😄', 'Almost! 😉',
+                    'Swipe faster! 💨', 'Not quite! 👀'
+                ];
+                const randomText = noTexts[Math.floor(Math.random() * noTexts.length)];
+                noBtn.textContent = randomText;
+                
+                // Create cute effect at old position
+                createMovementEffect(noBtnRect.left + noBtnRect.width/2, noBtnRect.top + noBtnRect.height/2);
+            };
+            
+            // Event listeners for no button
+            noBtn.addEventListener('mouseover', moveNoButton);
+            noBtn.addEventListener('touchstart', (e) => {
+                e.preventDefault();
+                moveNoButton();
+            });
+            
+            // For better mobile experience - move on touch
+            noBtn.addEventListener('touchmove', (e) => {
+                e.preventDefault();
+                const touch = e.touches[0];
+                const element = document.elementFromPoint(touch.clientX, touch.clientY);
+                if (element === noBtn) {
+                    moveNoButton();
+                }
+            });
+            
+            noBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                moveNoButton();
+            });
+            
+            // Yes button click handler
+            yesBtn.addEventListener('click', () => {
+                // Celebration response
+                responseText.innerHTML = "Yay! You've made me the happiest person in the world! 💖🎊<br>I can't wait to celebrate Valentine's Day with you!";
+                responseText.style.fontSize = "2rem";
+                responseText.style.color = "#ff0066";
+                
+                // Create massive celebration
+                createFloatingHearts(50);
+                createConfetti();
+                
+                // Transform yes button
+                yesBtn.innerHTML = "You said YES! 💝🎉";
+                yesBtn.style.background = "linear-gradient(145deg, #00cc66, #00994d)";
+                yesBtn.style.borderColor = "#00aa55";
+                yesBtn.style.transform = "scale(1.1)";
+                
+                // Hide no button with cute animation
+                noBtn.style.opacity = "0";
+                noBtn.style.transform = "translateX(-50%) scale(0)";
+                noBtn.style.pointerEvents = "none";
+                
+                // Add cute sound if on iOS (vibration pattern)
+                if (navigator.vibrate) {
+                    navigator.vibrate([100, 50, 100, 50, 200]);
+                }
+                
+                // Speak celebration message if supported
+                if ('speechSynthesis' in window) {
+                    const msg = new SpeechSynthesisUtterance();
+                    msg.text = "Yay! Mihika said yes to being my Valentine! This is the best day ever!";
+                    msg.rate = 1.1;
+                    msg.pitch = 1.3;
+                    window.speechSynthesis.speak(msg);
+                }
+            });
+            
+            // Create floating hearts effect
+            function createFloatingHearts(count) {
+                const heartEmojis = ['💖', '💕', '💗', '💓', '💞', '💘', '💝'];
+                
+                for (let i = 0; i < count; i++) {
+                    setTimeout(() => {
+                        const heart = document.createElement('div');
+                        heart.className = 'floating-heart';
+                        heart.innerHTML = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+                        
+                        // Random position and size
+                        heart.style.left = Math.random() * 100 + '%';
+                        heart.style.fontSize = (Math.random() * 25 + 15) + 'px';
+                        
+                        // Random animation
+                        const duration = Math.random() * 3 + 2;
+                        const delay = Math.random() * 2;
+                        
+                        heart.style.animation = `heartFloat ${duration}s ${delay}s linear forwards`;
+                        floatingHearts.appendChild(heart);
+                        
+                        // Remove after animation completes
+                        setTimeout(() => {
+                            if (heart.parentNode) {
+                                heart.remove();
+                            }
+                        }, (duration + delay) * 1000);
+                    }, i * 100);
+                }
+                
+                // Add CSS animation if not already present
+                if (!document.getElementById('heartFloatAnimation')) {
+                    const style = document.createElement('style');
+                    style.id = 'heartFloatAnimation';
+                    style.textContent = `
+                        @keyframes heartFloat {
+                            0% { 
+                                opacity: 0; 
+                                transform: translateY(100vh) rotate(0deg); 
+                            }
+                            10% { 
+                                opacity: 1; 
+                            }
+                            90% { 
+                                opacity: 1; 
+                            }
+                            100% { 
+                                opacity: 0; 
+                                transform: translateY(-100px) rotate(360deg); 
+                            }
+                        }
+                    `;
+                    document.head.appendChild(style);
+                }
+            }
+            
+            // Create movement effect for no button
+            function createMovementEffect(x, y) {
+                const effect = document.createElement('div');
+                effect.style.position = 'fixed';
+                effect.style.left = x + 'px';
+                effect.style.top = y + 'px';
+                effect.style.transform = 'translate(-50%, -50%)';
+                effect.style.fontSize = '2rem';
+                effect.style.zIndex = '1000';
+                effect.style.pointerEvents = 'none';
+                effect.innerHTML = '✨';
+                document.body.appendChild(effect);
+                
+                // Animate effect
+                effect.animate([
+                    { opacity: 1, transform: 'translate(-50%, -50%) scale(1)' },
+                    { opacity: 0, transform: 'translate(-50%, -50%) scale(2) rotate(180deg)' }
+                ], {
+                    duration: 600,
+                    easing: 'ease-out'
+                });
+                
+                // Remove after animation
+                setTimeout(() => {
+                    effect.remove();
+                }, 600);
+            }
+            
+            // Create confetti celebration
+            function createConfetti() {
+                const confettiColors = ['#ff0066', '#ff3385', '#ff66b2', '#ffcc00', '#00cc66', '#ff9900'];
+                
+                for (let i = 0; i < 80; i++) {
+                    setTimeout(() => {
+                        const confetti = document.createElement('div');
+                        confetti.style.position = 'fixed';
+                        confetti.style.left = Math.random() * 100 + 'vw';
+                        confetti.style.top = '-30px';
+                        confetti.style.width = (Math.random() * 15 + 8) + 'px';
+                        confetti.style.height = (Math.random() * 15 + 8) + 'px';
+                        confetti.style.backgroundColor = confettiColors[Math.floor(Math.random() * confettiColors.length)];
+                        confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                        confetti.style.zIndex = '9999';
+                        confetti.style.pointerEvents = 'none';
+                        confetti.style.opacity = '0.9';
+                        document.body.appendChild(confetti);
+                        
+                        // Animate confetti falling
+                        const animation = confetti.animate([
+                            { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+                            { transform: `translateY(100vh) rotate(${Math.random() * 720}deg)`, opacity: 0 }
+                        ], {
+                            duration: Math.random() * 3000 + 2000,
+                            easing: 'cubic-bezier(0.1, 0.8, 0.2, 1)'
+                        });
+                        
+                        // Remove after animation
+                        animation.onfinish = () => {
+                            confetti.remove();
+                        };
+                    }, i * 30);
+                }
+            }
+            
+            // Initialize no button position
+            setTimeout(() => {
+                moveNoButton();
+            }, 800);
+            
+            // Add some random floating hearts periodically
+            setInterval(() => {
+                createFloatingHearts(3);
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
